@@ -1,0 +1,20 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Данные (раскомментируйте строки ниже, если файлы датасетов весят >50 МБ)
+# *.csv
+# *.xlsx
+# *.pkl
+# *.h5
+
+# ОС
+.DS_Store
+Thumbs.db
